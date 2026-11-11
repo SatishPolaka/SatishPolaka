@@ -1,74 +1,105 @@
-# Satish Polaka
+
+# Hi, I'm Satish Polaka 👋
 
 ### AWS & Azure Cloud | DevOps Engineer | Infrastructure Automation
 
-Cloud & DevOps Engineer with **4+ years of IT experience**, specialising in cloud infrastructure, infrastructure automation, CI/CD and containerisation.
+Cloud and DevOps professional with **4+ years of overall IT experience**, focused on cloud infrastructure, automation, CI/CD pipelines and containerisation.
 
-Experienced in working with AWS and Azure cloud services, Infrastructure as Code, configuration management, CI/CD pipelines, container platforms and Linux environments.
+I work with AWS cloud services, Infrastructure as Code, configuration management, container technologies and Linux environments. I use tools such as Terraform, Ansible, Jenkins, Docker, Kubernetes and GitHub Actions to implement infrastructure automation and deployment workflows.
 
-Focused on building reliable infrastructure, automating operational processes, improving deployment workflows and implementing monitoring and security practices.
+I am interested in building reliable cloud infrastructure, improving deployment processes, automating repetitive tasks and applying DevOps practices through practical projects.
 
----
-
-## Technical Expertise
-
-| Area                        | Technologies                                                          |
-| --------------------------- | --------------------------------------------------------------------- |
-| Cloud Platforms             | AWS, Microsoft Azure                                                  |
-| AWS Services                | EC2, S3, IAM, VPC, Route 53, Lambda, ECS, EKS, CloudWatch, CloudFront |
-| Azure Services              | Virtual Machines, Storage, VNet, Resource Groups, RBAC, Azure Monitor |
-| Infrastructure as Code      | Terraform                                                             |
-| Configuration Management    | Ansible                                                               |
-| Containers & Orchestration  | Docker, Docker Compose, Kubernetes, Amazon EKS                        |
-| CI/CD & Build Automation    | Jenkins, GitHub Actions, Maven                                        |
-| Artifact Management         | Nexus Repository                                                      |
-| Code Quality & Security     | SonarQube, Trivy                                                      |
-| Monitoring & Observability  | Prometheus, Grafana, CloudWatch                                       |
-| Logging                     | Splunk, Kibana                                                        |
-| Operating Systems           | Linux                                                                 |
-| Scripting & Version Control | Shell Scripting, Git, GitHub                                          |
+Currently focused on strengthening my expertise in AWS, Kubernetes, CI/CD and cloud infrastructure automation.
 
 ---
 
-## 🛠️ Technology Badges
+## 🛠️ Technical Skills
 
-<p align="left">
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
-<img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white"/>
-<img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white"/>
-</p>
-
----
----
-
-## Engineering Focus
-
-* Cloud infrastructure provisioning and management.
-* Infrastructure automation using Terraform and Ansible.
-* CI/CD pipeline development and deployment automation.
-* Containerisation and Kubernetes orchestration.
-* Linux administration and operational troubleshooting.
-* Application monitoring and infrastructure observability.
-* Container security and code quality analysis.
-
----
-## Connect
-
-* LinkedIn: [Satish Polaka](https://www.linkedin.com/in/satish-reddy-883896343)
-* GitHub: [SatishPolaka](https://github.com/SatishPolaka)
-* Email: [satishpolaka@gmail.com](mailto:satishpolaka@gmail.com)
+| Category | Technologies |
+|---|---|
+| Cloud Platforms | AWS, Microsoft Azure |
+| AWS Services | EC2, S3, IAM, VPC, Route 53, Lambda, ECS, EKS, CloudWatch |
+| Infrastructure as Code | Terraform |
+| Configuration Management | Ansible |
+| Containers | Docker, Docker Compose |
+| Container Orchestration | Kubernetes, Amazon EKS |
+| CI/CD | Jenkins, GitHub Actions |
+| Build & Artifact Management | Maven, Nexus Repository |
+| Code Quality & Security | SonarQube, Trivy |
+| Monitoring & Observability | Prometheus, Grafana, CloudWatch |
+| Logging | Splunk, Kibana |
+| Operating Systems | Linux |
+| Scripting & Version Control | Shell Scripting, Git, GitHub |
 
 ---
 
-**CLOUD INFRASTRUCTURE | AUTOMATION | CI/CD | DEVOPS**
+## 🚀 Selected Projects
+
+### 1. AWS 3-Tier Java Application
+[View Repository](https://github.com/SatishPolaka/aws-3-tier-java-application)
+
+Cloud application project focused on deploying a three-tier architecture using AWS infrastructure components.
+
+### 2. AWS Scalable VPC Architecture
+[View Repository](https://github.com/SatishPolaka/aws-scalable-vpc-architecture)
+
+Infrastructure project focused on AWS networking and scalable VPC architecture.
+
+### 3. Django AWS ECS Deployment
+[View Repository](https://github.com/SatishPolaka/django-aws-ecs-deployment)
+
+Project focused on containerising and deploying a Django application using AWS ECS.
+
+### 4. Docker Production Reference
+[View Repository](https://github.com/SatishPolaka/docker-production-reference)
+
+Practical Docker notes and examples covering container management, images, volumes, networking and production-related concepts.
+
+### 5. Kubernetes Manifest Reference
+[View Repository](https://github.com/SatishPolaka/kubernetes-manifest-reference)
+
+Reference repository covering Kubernetes manifests and commonly used Kubernetes resources.
+
+### 6. GitHub Multi-Repository Automation
+[View Repository](https://github.com/SatishPolaka/github-multi-repo-automation)
+
+Automation project focused on managing GitHub repositories through scripting and API integration.
+
+---
+
+## 📚 Technical Interests
+
+- AWS Cloud Infrastructure and Architecture
+- Infrastructure as Code using Terraform
+- Configuration Management using Ansible
+- CI/CD Pipeline Implementation
+- Docker and Kubernetes
+- Container Orchestration using Amazon EKS
+- Cloud Monitoring and Logging
+- DevOps Automation and Security
+
+---
+
+## 🌍 Career Interests
+
+Interested in opportunities as:
+
+- AWS DevOps Engineer
+- Cloud Engineer
+- DevOps Engineer
+- Infrastructure Automation Engineer
+
+**Location:** Bengaluru, India  
+**Relocation:** Open to relocation to Germany 🇩🇪
+
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** https://github.com/SatishPolaka
+- **LinkedIn:** https://www.linkedin.com/in/satish-reddy-883896343
+- **Email:** satishpolaka@gmail.com
+
+---
+
+*Thanks for visiting my profile!*
