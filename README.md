@@ -89,9 +89,6 @@ Interested in opportunities as:
 - DevOps Engineer
 - Infrastructure Automation Engineer
 
-**Location:** Bengaluru, India  
-**Relocation:** Open to relocation to Germany 🇩🇪
-
 ---
 
 ## 📫 Connect With Me
