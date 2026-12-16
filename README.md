@@ -24,7 +24,6 @@ My focus is on building reliable cloud environments, improving deployment workfl
 - Managing containerised applications with Docker and Kubernetes.
 - Developing and maintaining CI/CD pipelines.
 - Working with GitOps, monitoring and DevSecOps practices.
-- Continuously improving cloud infrastructure and deployment processes.
 
 ## Technical Skills
 
@@ -48,45 +47,65 @@ My focus is on building reliable cloud environments, improving deployment workfl
 
 ## Featured Projects
 
-### 1. Blood Bank Management System – AWS DevOps
+### AWS & Cloud Infrastructure
 
-A hands-on DevOps project focused on deploying a PHP and MySQL application on AWS.
+**[AWS Scalable VPC Architecture](https://github.com/SatishPolaka/aws-scalable-vpc-architecture)**
 
-- Provisioned AWS infrastructure using Terraform.
-- Containerised the application using Docker.
-- Used Jenkins for continuous integration.
-- Used Amazon ECR for Docker image management.
-- Configured Argo CD for GitOps-based deployment to Amazon EKS.
-- Integrated Amazon RDS for database hosting.
+AWS networking and infrastructure architecture using Terraform, including VPC components and scalable infrastructure patterns.
 
-### 2. Polyglot E-Commerce Microservices
+**[Terraform Modular AWS Architecture](https://github.com/SatishPolaka/terraform-modular-aws-architecture)**
 
-A microservices-based e-commerce project involving 12 services, with a focus on DevOps implementation and deployment.
+Terraform-based AWS infrastructure organised around reusable and modular configurations.
 
-- Worked on CI/CD pipeline implementation using Jenkins.
-- Containerised application services using Docker.
-- Worked with Kubernetes and Amazon EKS for deployment.
-- Focused on deployment workflows and application delivery.
+**[AWS EKS Terraform Jenkins CI/CD](https://github.com/SatishPolaka/aws-eks-terraform-jenkins-cicd)**
 
-### 3. Terraform – AWS Infrastructure Automation
+AWS EKS infrastructure and Jenkins CI/CD implementation.
 
-Hands-on infrastructure automation using reusable Terraform configurations.
+**[AWS 3-Tier Java Application](https://github.com/SatishPolaka/aws-3-tier-java-application)**
 
-- Provisioned AWS resources using Terraform.
-- Organised infrastructure using reusable modules.
-- Worked with Dev, QA, UAT and Production environment configurations.
-- Configured remote state management using an Amazon S3 backend.
+Three-tier Java application deployment on AWS using VPC, EC2, RDS, Nginx, Tomcat and supporting infrastructure.
 
-### 4. Jenkins CI/CD Pipeline
+### Kubernetes & GitOps
 
-A practical CI/CD pipeline integrating application build, quality checks and deployment stages.
+**[Production Grade GitOps Microservices](https://github.com/SatishPolaka/production-grade-gitops-microservices)**
 
-- Integrated GitHub for source code management.
-- Used Maven for application builds.
-- Integrated SonarQube for code quality analysis.
-- Configured quality gate checks.
-- Used Nexus for artifact management.
-- Worked on application deployment to Tomcat.
+A Kubernetes and GitOps-focused microservices project.
+
+**[Blood Bank AWS DevOps](https://github.com/SatishPolaka/blood-bank-aws-devops)**
+
+A hands-on project using Docker, Terraform, Jenkins, Amazon ECR, Amazon EKS, Argo CD and Amazon RDS to deploy a PHP and MySQL application.
+
+**[Kubernetes Manifest Reference](https://github.com/SatishPolaka/kubernetes-manifest-reference)**
+
+Practical Kubernetes manifest examples and configuration reference.
+
+### CI/CD & DevSecOps
+
+**[JPetStore Java DevOps CI/CD](https://github.com/SatishPolaka/jpetstore-java-devops-cicd)**
+
+Java application DevOps and CI/CD project.
+
+**[Cloud Native Food Discovery – DevSecOps](https://github.com/SatishPolaka/cloud-native-food-discovery-devsecops)**
+
+Cloud-native application project focused on DevSecOps practices.
+
+**[DevSecOps Streaming Web App – AWS](https://github.com/SatishPolaka/devsecops-streaming-web-app-aws)**
+
+AWS-based streaming web application with a DevSecOps focus.
+
+**[Java CI/CD with Jenkins and Docker Swarm](https://github.com/SatishPolaka/java-cicd-jenkins-docker-swarm)**
+
+End-to-end Java CI/CD pipeline using Jenkins, Maven, SonarQube, Nexus, Docker, Trivy and Docker Swarm.
+
+### Automation
+
+**[GitHub Multi-Repository Automation](https://github.com/SatishPolaka/github-multi-repo-automation)**
+
+Python-based automation for working with multiple GitHub repositories.
+
+**[AI DevOps Agent](https://github.com/SatishPolaka/ai-devops-agent)**
+
+An AI-assisted project focused on automating DevOps project generation and GitHub workflows.
 
 ## Engineering Focus
 
@@ -99,11 +118,11 @@ A practical CI/CD pipeline integrating application build, quality checks and dep
 
 ## Currently Working On
 
-- Strengthening Kubernetes and Amazon EKS knowledge.
-- Improving Terraform module design and infrastructure automation.
-- Exploring GitOps workflows with Argo CD.
-- Practising DevSecOps integration in CI/CD pipelines.
-- Building practical AWS cloud and DevOps projects.
+- Improving Kubernetes and Amazon EKS implementation.
+- Building reusable Terraform infrastructure.
+- Strengthening GitOps workflows with Argo CD.
+- Integrating security checks into CI/CD pipelines.
+- Exploring automation for cloud and DevOps workflows.
 
 ## GitHub Statistics
 
