@@ -1,11 +1,19 @@
-<!-- Animated header -->
 <div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:8795A1,100:B7C1C9&height=180&section=header&text=Satish%20Polaka&fontSize=42&fontColor=FFFFFF&fontAlignY=45"
+    width="100%"
+    alt="Satish Polaka"
+  />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Satish%20Polaka&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AWS%20%7C%20Cloud%20%7C%20DevOps%20Engineer&descAlignY=58&descSize=18" width="100%" />
+  <br/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=2C5364&center=true&vCenter=true&width=650&lines=Building+and+automating+cloud+infrastructure;AWS+%7C+Terraform+%7C+Docker+%7C+Kubernetes;CI%2FCD+%7C+GitOps+%7C+DevSecOps" alt="Typing SVG" />
-</a>
+  <h2>AWS Cloud & DevOps Engineer</h2>
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=600&size=25&duration=2500&pause=900&color=647481&center=true&vCenter=true&width=850&lines=AWS+Cloud+%26+DevOps+Engineer;Cloud+Infrastructure+%7C+AWS+%26+Azure;Infrastructure+as+Code+%7C+Terraform;CI%2FCD+Automation+%7C+Jenkins+%26+GitHub+Actions;Containers+%7C+Docker+%26+Kubernetes;GitOps+%7C+Argo+CD;Building+Reliable+Cloud+Solutions"
+    alt="Professional role and technical skills"
+  />
+</div>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=SatishPolaka&label=Profile%20views&color=2C5364&style=flat" alt="Profile views" />
