@@ -1,15 +1,15 @@
-name: Generate Premium Lion Contribution Animation
+name: Generate Lion Contribution Animation
 
 on:
   workflow_dispatch:
   schedule:
     - cron: "17 3 * * *"
   push:
-    branches:
-      - main
+    branches: [main]
     paths:
       - ".github/workflows/lion-contribution.yml"
-      - "scripts/lion_contribution.py"
+      - "scripts/generate_lion.py"
+      - "assets/lion_frames/**"
 
 permissions:
   contents: write
@@ -29,13 +29,13 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install pillow requests cairosvg
+          pip install pillow requests beautifulsoup4
 
-      - name: Generate premium lion animation
+      - name: Generate animation
         env:
           GITHUB_USERNAME: SatishPolaka
           OUTPUT_GIF: dist/lion-contribution.gif
-        run: python scripts/lion_contribution.py
+        run: python scripts/generate_lion.py
 
       - name: Publish GIF to output branch
         uses: peaceiris/actions-gh-pages@v4
