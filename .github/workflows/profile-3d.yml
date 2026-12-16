@@ -1,5 +1,5 @@
 
-name: Generate 3D Contribution Graph
+name: Generate U-Shaped 3D Profile
 
 on:
   schedule:
@@ -10,23 +10,25 @@ permissions:
   contents: write
 
 jobs:
-  build:
+  generate:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@v4
 
-      - name: Generate 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@latest
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
 
-      - name: Commit and push generated graph
+      - name: Generate 3D U-shaped graphic
+        run: python generate_3d.py
+
+      - name: Commit generated graphic
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A .
-          git commit -m "Generate 3D contribution graph" || exit 0
+          git add profile-3d-contrib/u-shape.svg
+          git diff --cached --quiet || git commit -m "Update U-shaped 3D profile graphic"
           git push
