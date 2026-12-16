@@ -9,103 +9,68 @@
 <p>   <img src="https://komarev.com/ghpvc/?username=SatishPolaka&label=Profile%20views&color=2C5364&style=flat" alt="Profile views" /> </p>
 
 </div>
-I am an AWS Cloud and DevOps Engineer with 4+ years of IT experience, focused on cloud infrastructure, automation, deployment workflows and production operations.
+I am an AWS Cloud and DevOps Engineer with 4+ years of IT experience, working across cloud operations, infrastructure support and automation.
 
-I work with cloud technologies and DevOps practices to build repeatable infrastructure, streamline application delivery and support reliable environments.
+My focus is on building reliable cloud environments, improving deployment workflows and applying automation to infrastructure and application delivery.
 - Working with AWS services and cloud infrastructure.
 - Automating infrastructure provisioning using Terraform.
-- Building and maintaining CI/CD pipelines.
-- Containerising applications using Docker and deploying workloads on Kubernetes.
-- Implementing GitOps workflows using Argo CD.
-- Exploring cloud-native engineering, infrastructure security and observability.
+- Managing containerised applications with Docker and Kubernetes.
+- Developing and maintaining CI/CD pipelines.
+- Working with GitOps, monitoring and DevSecOps practices.
+- Continuously improving cloud infrastructure and deployment processes.
 <p align="center">   <img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible,docker,kubernetes,jenkins,githubactions,linux,bash,git,github,python,java,mysql,prometheus,grafana&perline=8" /> </p>
 Category	Technologies
 Cloud Platforms	AWS, Azure
 Infrastructure as Code	Terraform
 Configuration Management	Ansible
-Containers	Docker, Docker Compose
-Container Orchestration	Kubernetes, Amazon EKS
+Containers & Orchestration	Docker, Docker Compose, Kubernetes, Amazon EKS
 CI/CD & GitOps	Jenkins, GitHub Actions, Argo CD
-Build & Artifact Management	Maven, Nexus
-Code Quality & Security	SonarQube, Trivy
-Monitoring & Observability	Prometheus, Grafana
-Logging	Splunk, Kibana
-Operating Systems	Linux
-Scripting & Programming	Shell Scripting, Python, Java
+Build & Code Quality	Maven, Nexus, SonarQube
+Security Scanning	Trivy
+Monitoring & Logging	Prometheus, Grafana, Splunk, Kibana
+Operating Systems & Scripting	Linux, Shell Scripting
+Programming & Database	Python, Java, MySQL
 Version Control	Git, GitHub
-Databases	MySQL
-Technologies: AWS, Terraform, Docker, Kubernetes, Jenkins, Argo CD, ECR, RDS
-
-A containerised application deployment project demonstrating an end-to-end DevOps workflow.
+A hands-on DevOps project focused on deploying a PHP and MySQL application on AWS.
 - Provisioned AWS infrastructure using Terraform.
-- Containerised the PHP application using Docker.
-- Used Jenkins to automate the CI pipeline.
-- Integrated Amazon ECR for container image storage.
-- Implemented GitOps-based deployment using Argo CD.
-- Deployed application workloads on Amazon EKS.
-- Used Amazon RDS for database hosting.
-Technologies: AWS, Docker, Kubernetes, Amazon EKS, Jenkins
-
-A microservices-based application deployment project involving 12 services.
-- Worked on the DevOps implementation and deployment workflow.
-- Managed CI/CD automation using Jenkins.
-- Containerised application services.
-- Deployed and managed workloads on Amazon EKS.
-- Worked with deployment configuration and application rollout processes.
-Technologies: AWS, Terraform, S3, VPC, EC2, IAM
-
-Infrastructure automation using reusable Terraform configurations.
-- Organised infrastructure into reusable Terraform modules.
-- Worked with environment separation across Dev, QA, UAT and Production.
-- Configured remote Terraform state storage using Amazon S3.
-- Automated provisioning of AWS infrastructure.
-- Worked with networking, compute and access-management resources.
-Technologies: Jenkins, GitHub, Maven, SonarQube, Nexus, Tomcat
-
-An automated build and deployment workflow.
-- Integrated source code management with GitHub.
-- Automated application builds using Maven.
+- Containerised the application using Docker.
+- Used Jenkins for continuous integration.
+- Used Amazon ECR for Docker image management.
+- Configured Argo CD for GitOps-based deployment to Amazon EKS.
+- Integrated Amazon RDS for database hosting.
+A microservices-based e-commerce project involving 12 services, with a focus on DevOps implementation and deployment.
+- Worked on CI/CD pipeline implementation using Jenkins.
+- Containerised application services using Docker.
+- Worked with Kubernetes and Amazon EKS for deployment.
+- Focused on deployment workflows and application delivery.
+Hands-on infrastructure automation using reusable Terraform configurations.
+- Provisioned AWS resources using Terraform.
+- Organised infrastructure using reusable modules.
+- Worked with Dev, QA, UAT and Production environment configurations.
+- Configured remote state management using an Amazon S3 backend.
+A practical CI/CD pipeline integrating application build, quality checks and deployment stages.
+- Integrated GitHub for source code management.
+- Used Maven for application builds.
 - Integrated SonarQube for code quality analysis.
-- Configured quality gate validation.
+- Configured quality gate checks.
 - Used Nexus for artifact management.
-- Automated application deployment to Tomcat.
-Technologies: Kubernetes, Amazon EKS, Argo CD, Docker, AWS
-
-Hands-on implementation of Kubernetes deployment and operations concepts.
-- Created Kubernetes deployment and service manifests.
-- Worked with ConfigMaps, Secrets and namespaces.
-- Explored network policies and workload communication.
-- Implemented GitOps deployment workflows using Argo CD.
-- Practised troubleshooting pod and deployment issues.
-I focus on practical implementation and the engineering principles behind reliable infrastructure and application delivery.
-- Infrastructure as Code and repeatable provisioning.
-- CI/CD automation and deployment consistency.
-- Containerisation and orchestration.
+- Worked on application deployment to Tomcat.
+- Infrastructure automation and repeatable deployments.
+- Cloud infrastructure operations and troubleshooting.
+- Containerisation and Kubernetes deployments.
+- CI/CD pipeline development and maintenance.
 - GitOps-based application delivery.
-- Infrastructure troubleshooting and operational support.
-- Code quality and container image security.
-- Monitoring, logging and observability.
-- Documentation and maintainable project structure.
-Cloud Infrastructure & DevOps Engineering
-
-Areas of professional experience and technical focus:
-- AWS cloud infrastructure and production workload support.
-- Cloud operations and infrastructure troubleshooting.
-- Automation and deployment workflow management.
-- Application support in enterprise environments.
-- Infrastructure reliability and operational processes.
-- AWS infrastructure automation with Terraform.
-- Kubernetes and Amazon EKS operations.
-- CI/CD pipeline improvements using Jenkins and GitHub Actions.
-- GitOps deployment workflows with Argo CD.
-- Container security and monitoring practices.
+- Monitoring, logging and deployment reliability.
+- Strengthening Kubernetes and Amazon EKS knowledge.
+- Improving Terraform module design and infrastructure automation.
+- Exploring GitOps workflows with Argo CD.
+- Practising DevSecOps integration in CI/CD pipelines.
+- Building practical AWS cloud and DevOps projects.
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=SatishPolaka&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SatishPolaka&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=SatishPolaka&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
 
 </div>
 <div align="center">
@@ -113,10 +78,5 @@ Areas of professional experience and technical focus:
 <a href="https://www.linkedin.com/in/satish-reddy-883896343">   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> <a href="https://github.com/SatishPolaka">   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> </a> <a href="mailto:satishpolaka@gmail.com">   <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a>
 
 </div>
-<div align="center">
 
-Building, automating and improving cloud infrastructure.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
-
-</div>
+<div align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" /> </div>
