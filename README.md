@@ -39,47 +39,18 @@ I am a Cloud and DevOps Engineer with 4+ years of IT experience, focused on buil
 **Operating Systems & Scripting:** Linux, Shell Scripting  
 **Version Control:** Git, GitHub
 
-## Featured Projects
+## 📝 Latest on LinkedIn
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/SatishPolaka/aws-3-tier-java-application">AWS 3-Tier Java Application</a></h3>
-      <p>Three-tier application deployment project focused on AWS infrastructure and application delivery.</p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/SatishPolaka/aws-scalable-vpc-architecture">AWS Scalable VPC Architecture</a></h3>
-      <p>AWS networking project covering VPC design and scalable network components.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/SatishPolaka/django-aws-ecs-deployment">Django on AWS ECS</a></h3>
-      <p>Containerisation and deployment of a Django application using Amazon ECS.</p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/SatishPolaka/docker-production-reference">Docker Production Reference</a></h3>
-      <p>Practical Docker reference covering images, containers, volumes, networking and operational practices.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/SatishPolaka/kubernetes-manifest-reference">Kubernetes Manifest Reference</a></h3>
-      <p>Kubernetes resource manifests and examples for common cluster workloads.</p>
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/SatishPolaka/github-multi-repo-automation">GitHub Multi-Repository Automation</a></h3>
-      <p>Automation project for managing GitHub repositories using scripts and APIs.</p>
-    </td>
-  </tr>
-</table>
+[![LinkedIn](https://img.shields.io/badge/Follow%20me%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/satish-reddy-883896343)
 
-## More Projects
+**Sharing insights and hands-on experiences in:**
+- AWS & Cloud Infrastructure
+- DevOps and CI/CD Automation
+- Docker & Kubernetes
+- Terraform and Infrastructure as Code
+- Cloud-Native Technologies
 
-- [Blood Bank AWS DevOps](https://github.com/SatishPolaka/blood-bank-aws-devops)
-- [JPetStore Java DevOps CI/CD](https://github.com/SatishPolaka/jpetstore-java-devops-cicd)
-- [Cloud-Native Food Discovery DevSecOps](https://github.com/SatishPolaka/cloud-native-food-discovery-devsecops)
-- [Production-Grade GitOps Microservices](https://github.com/SatishPolaka/production-grade-gitops-microservices)
+[View My LinkedIn Posts →](www.linkedin.com/in/satish-reddy-883896343/recent-activity/all/)
 
 ## GitHub Statistics
 
