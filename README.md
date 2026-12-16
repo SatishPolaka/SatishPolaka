@@ -50,7 +50,15 @@ I am a Cloud and DevOps Engineer with 4+ years of IT experience, focused on buil
 - Terraform and Infrastructure as Code
 - Cloud-Native Technologies
 
-[View My LinkedIn Posts →](www.linkedin.com/in/satish-reddy-883896343/recent-activity/all/)
+## 📝 Latest LinkedIn Posts
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/satish-polaka-883896343/recent-activity/all/">
+    <img src="https://img.shields.io/badge/Explore%20My%20Technical%20Posts-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+</p>
+
+<!-- LinkedIn posts will be displayed here -->
 
 ## GitHub Statistics
 
