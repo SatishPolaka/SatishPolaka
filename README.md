@@ -1,10 +1,16 @@
- <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:34495E,100:5D6D7E&height=200&section=header&text=Satish%20Polaka&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+<!-- Animated header -->
+<div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=5D6D7E&center=true&vCenter=true&width=650&lines=AWS+Cloud+%26+DevOps+Engineer;Infrastructure+as+Code+%7C+Terraform;Docker+%7C+Kubernetes+%7C+CI%2FCD;Building+Reliable+Cloud+Solutions" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Satish%20Polaka&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AWS%20%7C%20Cloud%20%7C%20DevOps%20Engineer&descAlignY=58&descSize=18" width="100%" />
 
-  <div align="right">
-  <img src="https://komarev.com/ghpvc/?username=SatishPolaka&label=PROFILE+VIEWS&color=596773&style=flat" alt="Profile Views" />
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=2C5364&center=true&vCenter=true&width=650&lines=Building+and+automating+cloud+infrastructure;AWS+%7C+Terraform+%7C+Docker+%7C+Kubernetes;CI%2FCD+%7C+GitOps+%7C+DevSecOps" alt="Typing SVG" />
+</a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=SatishPolaka&label=Profile%20views&color=2C5364&style=flat" alt="Profile views" />
+</p>
+
 </div>
 
 ## About Me
