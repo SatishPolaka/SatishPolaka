@@ -3,7 +3,8 @@
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=5D6D7E&center=true&vCenter=true&width=650&lines=AWS+Cloud+%26+DevOps+Engineer;Infrastructure+as+Code+%7C+Terraform;Docker+%7C+Kubernetes+%7C+CI%2FCD;Building+Reliable+Cloud+Solutions" alt="Typing SVG" />
 
-  <img src="https://komarev.com/ghpvc/?username=SatishPolaka&style=flat-square&color=5D6D7E&label=PROFILE+VIEWS" />
+  <div align="right">
+  <img src="https://komarev.com/ghpvc/?username=SatishPolaka&label=PROFILE+VIEWS&color=596773&style=flat" alt="Profile Views" />
 </div>
 
 ## About Me
