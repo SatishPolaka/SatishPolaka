@@ -1,0 +1,44 @@
+name: Generate Lion Contribution Animation
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/lion-contribution.yml"
+      - "scripts/lion_contribution.py"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip pillow requests
+
+      - name: Generate the lion GIF from GitHub contribution data
+        env:
+          GITHUB_USERNAME: SatishPolaka
+          OUTPUT_GIF: dist/lion-contribution.gif
+        run: python scripts/lion_contribution.py
+
+      - name: Publish GIF to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: ./dist
+          force_orphan: true
