@@ -9,7 +9,7 @@ on:
     paths:
       - ".github/workflows/lion-contribution.yml"
       - "scripts/generate_lion.py"
-      - "assets/lion_frames/**"
+      - "assets/lion.png"
 
 permissions:
   contents: write
