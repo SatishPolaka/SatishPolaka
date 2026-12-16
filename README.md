@@ -35,30 +35,9 @@ I am a Cloud and DevOps Engineer with 4+ years of IT experience, focused on buil
 **Containers & Orchestration:** Docker, Docker Compose, Kubernetes, Amazon EKS  
 **CI/CD & GitOps:** Jenkins, GitHub Actions, Argo CD  
 **Build & Quality:** Maven, Nexus, SonarQube, Trivy  
-**Monitoring & Logging:** Prometheus, Grafana, Splunk, Kibana  
+**Monitoring & Logging:** Prometheus, Grafana, Splunk, Kibana 
 **Operating Systems & Scripting:** Linux, Shell Scripting  
 **Version Control:** Git, GitHub
-
-## 📝 Latest on LinkedIn
-
-[![LinkedIn](https://img.shields.io/badge/Follow%20me%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](www.linkedin.com/in/satish-reddy-883896343)
-
-**Sharing insights and hands-on experiences in:**
-- AWS & Cloud Infrastructure
-- DevOps and CI/CD Automation
-- Docker & Kubernetes
-- Terraform and Infrastructure as Code
-- Cloud-Native Technologies
-
-## 📝 Latest LinkedIn Posts
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/satish-polaka-883896343/recent-activity/all/">
-    <img src="https://img.shields.io/badge/Explore%20My%20Technical%20Posts-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
-
-<!-- LinkedIn posts will be displayed here -->
 
 ## GitHub Statistics
 
@@ -66,19 +45,6 @@ I am a Cloud and DevOps Engineer with 4+ years of IT experience, focused on buil
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=SatishPolaka&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SatishPolaka&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 </div>
-
-## 3D Contribution Graph
-
-
-## GitHub Contribution 
-
-<p align="center">
-  <img
-    src="./profile-3d-contrib/u-shape.svg"
-    alt="U-shaped 3D contribution landscape"
-    width="100%"
-  />
-</p>
 
 ## Connect
 
